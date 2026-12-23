@@ -1,0 +1,11 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sherwin and Depthy//Wedding//EN
+BEGIN:VEVENT
+UID:20270109-0200-sherwin-depthy@wedding.local
+DTSTAMP:20261222T215301Z
+DTSTART:20270109T020000Z
+SUMMARY:Sherwin & Depthy’s Wedding
+LOCATION:The Village Resort\, Sta. Maria\, Umingan\, Pangasinan\, Philippines
+END:VEVENT
+END:VCALENDAR
