@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^$ /january-9-2026/ [R=302,L]
