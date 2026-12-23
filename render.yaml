@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: sherwin-depthy-wedding
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
